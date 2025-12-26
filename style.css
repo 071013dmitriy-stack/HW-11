@@ -1,0 +1,192 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #212121;
+  background-color: #ffffff;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ====== HEADER ====== */
+header {
+  border-bottom: 1px solid #ececec;
+}
+
+header > div {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header span {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2196f3;
+}
+
+nav a {
+  margin-left: 30px;
+  font-weight: 500;
+}
+
+/* ====== HERO ====== */
+main section:first-child {
+  background-color: #2f303a;
+  color: #ffffff;
+  text-align: center;
+  padding: 200px 15px;
+}
+
+main section:first-child h1 {
+  font-size: 44px;
+  font-weight: 700;
+  text-transform: uppercase;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+main section:first-child button {
+  padding: 15px 32px;
+  font-size: 16px;
+  background-color: #2196f3;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ====== FEATURES ====== */
+main section:nth-child(2) {
+  padding: 94px 15px;
+}
+
+main section:nth-child(2) ul {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+}
+
+main section:nth-child(2) li {
+  flex: 1;
+}
+
+main section:nth-child(2) h3 {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+main section:nth-child(2) p {
+  font-size: 14px;
+  color: #757575;
+}
+
+/* ====== SERVICES ====== */
+main section:nth-child(3) {
+  padding-bottom: 94px;
+  text-align: center;
+}
+
+main section:nth-child(3) h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+main section:nth-child(3) ul {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+}
+
+/* ====== TEAM ====== */
+main section:nth-child(4) {
+  background-color: #f5f4fa;
+  padding: 94px 15px;
+  text-align: center;
+}
+
+main section:nth-child(4) h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+main section:nth-child(4) ul {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+}
+
+main section:nth-child(4) li {
+  background-color: #ffffff;
+  padding-bottom: 30px;
+  border-radius: 4px;
+}
+
+main section:nth-child(4) h4 {
+  margin-top: 30px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+main section:nth-child(4) p {
+  font-size: 14px;
+  color: #757575;
+  margin-top: 10px;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #2f303a;
+  padding: 60px 15px;
+  color: #ffffff;
+}
+
+footer p {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2196f3;
+  margin-bottom: 20px;
+}
+
+footer address {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: normal;
+}
+
+h2{
+    width: 350;
+    height: 220;
+    margin: 15px 10px 20px 10px;
+    padding: 30px;
+    
+    color: green;
+}
